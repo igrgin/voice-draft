@@ -4,7 +4,7 @@ How the engineering skills should consume this repo's domain documentation when 
 
 ## Layout
 
-This repo uses a **single-context** domain documentation layout.
+This repo uses a **single-context** domain documentation layout. When an installed skill refers to `GLOSSARY.md`, use this repo’s `CONTEXT.md`.
 
 ## Before exploring, read these
 
