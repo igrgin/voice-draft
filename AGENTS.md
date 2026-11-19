@@ -1,5 +1,9 @@
 ## Agent skills
 
+Use `.agents/skills/` for the shared Home Repo skills. Before implementation,
+review, or coordination, read `~/Documents/home-repo/docs/agent-workflow.md`.
+Before GitHub work, follow `~/Documents/home-repo/docs/github-workflow.md`.
+
 ### Issue tracker
 
 Issues are tracked in GitHub Issues; external PRs are not a triage request surface. See `docs/agents/issue-tracker.md`.
